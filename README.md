@@ -26,6 +26,11 @@ npm run build    # dist/ 정적 빌드 (base: './')
 npm run preview  # 빌드 미리보기
 ```
 
+## 배포
+
+- GitHub Pages: `main` 브랜치 `/docs` 폴더 (정적 빌드 결과물 커밋)
+- `.github/workflows/deploy.yml`: GitHub Actions 배포용 워크플로우 (저장소 Pages 소스를 "GitHub Actions"로 바꿀 때 사용)
+
 ## 시세
 
 - REST: `https://www.okx.com/api/v5/...`

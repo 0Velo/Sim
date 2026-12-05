@@ -105,7 +105,15 @@ export function ChartPanel() {
       }
       const d = param.seriesData.get(cs) as any
       if (d && d.open !== undefined) {
-        setHover({ time: Number(param.time), open: d.open, high: d.high, low: d.low, close: d.close, volume: 0 })
+        const vd = param.seriesData.get(vs) as any
+        setHover({
+          time: Number(param.time),
+          open: d.open,
+          high: d.high,
+          low: d.low,
+          close: d.close,
+          volume: vd?.value ?? 0,
+        })
       }
     })
 
